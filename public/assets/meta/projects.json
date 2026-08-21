@@ -1,0 +1,242 @@
+[
+  {
+    "id": "diamond-empire",
+    "slug": "diamond-empire-bhiwandi",
+    "title": "Diamond Empire",
+    "subtitle": "G+26 Residential Landmark — 4 Towers",
+    "location": "Shelar, Bhiwandi — Wada Road, Near Hanuman Mandir, Dist. Thane",
+    "area": "Shelar, Bhiwandi",
+    "status": "Upcoming",
+    "category": "Partnered • Invested • Affiliated",
+    "typology": "G+18 | 4 Towers — 550 Flats · 9 Bungalows · 45,000 Sq. Ft. Commercial",
+    "typologyShort": "G+18 · 4 Towers · 550 Flats",
+    "scale": "~7.29 Lac Sq. Ft. BUA",
+    "specs": {
+      "floors": "G+18 (Brochure) / G+26 as per full potential — 4 Towers",
+      "units": "550 Flats (approx)",
+      "bungalows": "9 Bungalows",
+      "commercial": "45,000 Sq. Ft. Shopping & Commercial Complex",
+      "plotArea": "16,940 Sqm (1,82,358 Sq. Ft.)",
+      "fsi": "4.00 (1.1+0.3+1.1)x1.6",
+      "bua": "67,760 Sqm / 7,29,434 Sq. Ft.",
+      "amenities": "40+ Amenities (proposed)"
+    },
+    "financials": {
+      "cost": 1531810890,
+      "sale": 4838219376,
+      "profit": 3306408486,
+      "roi": "216%",
+      "costPerSqft": 1700,
+      "saleResidential": 6500,
+      "saleCommercial": 15000
+    },
+    "description": "Upcoming township-scale project in Bhiwandi's high-growth Shelar corridor. 4 high-rise towers with shopping complex and standalone bungalows. Designed for mid-premium family buyers seeking connectivity to Thane–Bhiwandi–Kalyan and future metro. Positioned as high-ROI invested project with detailed cost sheet (₹153 Cr cost, ₹483 Cr sale, ₹330 Cr profitability — 216% ROI).",
+    "highlights": [
+      "4 High-Rise Towers",
+      "550 Flats + 9 Bungalows",
+      "45k Sq.Ft. Commercial",
+      "7.29 Lac Sq.Ft. BUA",
+      "216% ROI • Investor Grade"
+    ],
+    "brochure": "/assets/brochures/Diamond_Empire_-_Brochure.pdf",
+    "costSheet": "/assets/brochures/Diamond_Empire_Full_potential.pdf",
+    "imagesKeys": [
+      "diamond_empire"
+    ],
+    "videoKeys": [
+      "diamond_empire"
+    ],
+    "gated": true,
+    "priority": 1
+  },
+  {
+    "id": "mateshwari-altur-kharghar-one",
+    "slug": "kharghar-one-mateshwari-altur",
+    "title": "Kharghar One — Mateshwari Altur",
+    "subtitle": "G+12 Residential & Commercial Tower",
+    "location": "Kharghar — Navi Mumbai",
+    "area": "Kharghar",
+    "status": "Completed",
+    "category": "Completed",
+    "typology": "G+12 Stories Residential + Commercial Tower",
+    "specs": {
+      "floors": "G+12",
+      "tower": "Single Tower — High-Street podium + pool",
+      "locationPin": "Kharghar One, Navi Mumbai"
+    },
+    "description": "Completed high-street mixed-use tower at Kharghar's prime node. Contemporary elevation with podium retail and rooftop amenities including swimming pool visible in aerial. Demonstrates Mirage Paradise capability in delivering timely, well-finished residential stock in Navi Mumbai's most demanded corridor.",
+    "highlights": [
+      "G+12 Completed",
+      "Mixed-Use — Retail + Homes",
+      "Podium + Pool Amenity",
+      "Kharghar Prime"
+    ],
+    "imagesKeys": [
+      "kharghar_one"
+    ],
+    "gated": false,
+    "priority": 2
+  },
+  {
+    "id": "ashtavinayak-residency-kharghar",
+    "slug": "ashtavinayak-residency-kharghar",
+    "title": "Ashtavinayak Residency",
+    "subtitle": "G+12 Residential & Commercial Tower",
+    "location": "Plot 80, Sector 19, Kharghar — Navi Mumbai",
+    "area": "Kharghar",
+    "status": "Completed",
+    "category": "Completed",
+    "typology": "G+12 Stories",
+    "description": "Completed mid-rise at Kharghar Sector 19 — beige elevation with staggered balconies, occupied and operational with ground-floor retail (Asian Paints referenced). Proof of delivered quality and livability.",
+    "highlights": [
+      "G+12 Completed",
+      "Occupied & Operational",
+      "Retail at High-Street",
+      "Kharghar Sector 19"
+    ],
+    "imagesKeys": [
+      "ashtavinayak_residency"
+    ],
+    "gated": false,
+    "priority": 3
+  },
+  {
+    "id": "ashtavinayak-aangan-ulwe",
+    "slug": "ashtavinayak-aangan-ulwe",
+    "title": "Ashtavinayak Aangan Ulwe",
+    "subtitle": "G+12 Residential & Commercial Tower",
+    "location": "Aangan, Ulwe — Navi Mumbai",
+    "area": "Ulwe",
+    "status": "Completed",
+    "category": "Completed",
+    "typology": "G+12 Residential + Commercial",
+    "description": "Completed tower at Ulwe — CIDCO's next high-growth waterfront node near JNPT/SEZ and upcoming Navi Mumbai International Airport. Validates group footprint across emerging Dronagiri/Ulwe corridor.",
+    "highlights": [
+      "G+12 Completed",
+      "Ulwe — Airport Corridor",
+      "JNPT / SEZ Proximity",
+      "Delivered Stock"
+    ],
+    "imagesKeys": [
+      "ashtavinayak_aangan"
+    ],
+    "gated": false,
+    "priority": 4
+  },
+  {
+    "id": "ashtavinayak-atlantic",
+    "slug": "ashtavinayak-atlantic",
+    "title": "Ashtavinayak Atlantic",
+    "subtitle": "G+26 — 6 Towers · 40+ Amenities",
+    "location": "Navi Mumbai — Taloja / Kharghar Belt (Atlantic Corridor)",
+    "area": "Taloja",
+    "status": "Upcoming",
+    "category": "Partnered • Invested • Affiliated",
+    "typology": "G+26 · 6 Towers · 40+ Amenities",
+    "description": "Large-format upcoming cluster — 6 high-rise towers with 40+ lifestyle amenities. Scales the group's ambition to township-level infrastructure and showcases capacity to conceive and market mega projects.",
+    "highlights": [
+      "G+26 · 6 Towers",
+      "40+ Amenities",
+      "Township Scale",
+      "Upcoming Launch"
+    ],
+    "imagesKeys": [
+      "atlantic"
+    ],
+    "gated": true,
+    "priority": 5
+  },
+  {
+    "id": "ashtavinayak-riverside-taloja",
+    "slug": "ashtavinayak-riverside-taloja",
+    "title": "Ashtavinayak Riverside",
+    "subtitle": "Riverside Luxury — Taloja",
+    "location": "Taloja — Navi Mumbai",
+    "area": "Taloja",
+    "status": "Upcoming",
+    "category": "Partnered • Invested • Affiliated",
+    "typology": "High-Rise Residential + Double-Height Commercial Podium",
+    "description": "Riverside-themed upcoming tower at Taloja with double-height retail podium. Connectivity pitch: Metro 1 min, Golf Course 10 min, Express Highway 10 min, Football Stadium 5 min, Navi Mumbai International Airport 15 min — strategic partner 99 Hectors.",
+    "highlights": [
+      "Metro 1 Min",
+      "Airport 15 Min",
+      "Riverside Theme",
+      "Double-Height Retail"
+    ],
+    "imagesKeys": [
+      "riverside"
+    ],
+    "gated": true,
+    "priority": 6
+  },
+  {
+    "id": "priyadarshini-panvel",
+    "slug": "priyadarshini-panvel-saboori",
+    "title": "Priyadarshini — By Saboori",
+    "subtitle": "Limited Edition 1, 2 & 3 BHK — Thoughtfully Crafted Residences",
+    "location": "Panvel — Navi Mumbai",
+    "area": "Panvel",
+    "status": "Partnered",
+    "category": "Partnered • Invested • Affiliated",
+    "typology": "1/2/3 BHK Residential",
+    "description": "Partnered project with Saboori Developers at Panvel — branded 'Live Where Life Is A Blessing'. Limited-edition craft residences targeting families seeking Panvel's Pushpak/airport corridor upside. Co-branded with Saboori identity.",
+    "highlights": [
+      "1/2/3 BHK",
+      "Panvel Airport Corridor",
+      "Partnered — Saboori",
+      "Family-Centric Design"
+    ],
+    "imagesKeys": [
+      "priyadarshini"
+    ],
+    "gated": true,
+    "priority": 7
+  },
+  {
+    "id": "amrapali-kharghar",
+    "slug": "amrapali-sector-12-kharghar",
+    "title": "Amrapali — Sector 12, Kharghar",
+    "subtitle": "Boutique Luxury Tower — By Saboori",
+    "location": "Sector 12, Kharghar — Navi Mumbai",
+    "area": "Kharghar",
+    "status": "Partnered",
+    "category": "Partnered • Invested • Affiliated",
+    "typology": "Boutique High-Rise",
+    "description": "Partnered boutique tower 'AMRAPALI' at Sector 12 Kharghar by Saboori — arched luxury facade, vertical branding, podium landscape. Shows affiliated depth in Kharghar's premium micro-market.",
+    "highlights": [
+      "Sector 12 Kharghar",
+      "Boutique Elevation",
+      "Partnered — Saboori",
+      "Lush Podium"
+    ],
+    "imagesKeys": [
+      "amrapali"
+    ],
+    "gated": true,
+    "priority": 8
+  },
+  {
+    "id": "sole-selling-portfolio",
+    "slug": "sole-selling-portfolio",
+    "title": "Strategic Alliances — Partnered Network",
+    "subtitle": "75+ Projects • 3,000+ Homes • Pan-Navi Mumbai Alliance",
+    "location": "Vashi · Taloja · Navi Mumbai",
+    "area": "Navi Mumbai",
+    "status": "Affiliated",
+    "category": "Partnered • Invested • Affiliated",
+    "typology": "Affiliated Partner Network — 75+ Projects",
+    "description": "Mirage Paradise extends as affiliated and invested partner across Navi Mumbai with a wide partner network: Sai Developers (Vashi — 50 projects), Siddharth Builders (Taloja — 15), City Builders (Taloja — 10) and broader alliances. Over 3,000 homes delivered through our integrated partner network and dedicated client support centre, with collaborations across PMC and government bodies for strategic land and development opportunities.",
+    "highlights": [
+      "Sai • 50 Projects",
+      "Siddharth • 15 Projects",
+      "City • 10 Projects",
+      "3,000+ Homes Delivered",
+      "Pan-Navi Mumbai Network"
+    ],
+    "imagesKeys": [
+      "sole_selling"
+    ],
+    "gated": false,
+    "priority": 9
+  }
+]
